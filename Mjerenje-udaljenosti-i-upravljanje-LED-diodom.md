@@ -41,10 +41,3 @@ if (distance < 30.0) {
 ## Integracija s timerom
 
 Mjerenje se aktivira unutar glavne petlje kada `timerFired` zastavica postane `true`. ISR funkcija ne izvodi izravno mjerenje kako bi se izbjeglo blokirajuće ponašanje u prekidnoj rutini.
-
-## Sažetak
-
-- Senzor HC-SR04 mjeri udaljenost svakih 1 sekundu
-- LED se pali ako je prepreka bliža od 30 cm
-- Obrađuje se unutar `loop()` funkcije radi očuvanja odziva na druge prekide
-- Prekid tajmera pokreće događaj mjerenja bez korištenja `delay()` funkcije
