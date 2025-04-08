@@ -29,7 +29,6 @@ U ovom laboratorijskom zadatku korišten je mikrokontroler **ESP32** i simulacij
 - **Ticker (tajmer)** za periodično okidanje svakih 1 sekundu
 - **`loop()` funkcija** koja obrađuje sve događaje po prioritetima
 - **Zastavice (flags)** koje povezuju ISR-ove i `loop()` funkciju
-- **Doxygen komentari** u kodu za automatsku dokumentaciju
 
 ## Dijagram povezanosti
 
