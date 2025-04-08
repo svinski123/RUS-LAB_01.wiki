@@ -39,7 +39,6 @@ ESP32 dozvoljava višestruke ISR funkcije, no **prioritet prekida** se ne može 
 **Prednosti ovog pristupa:**
 - Jednostavna implementacija
 - Laka kontrola prioriteta izmjenom redoslijeda uvjeta
-- Pogodno za edukacijske i prototipske svrhe
 
 **Ograničenja:**
 - Nije pogodna za izuzetno brze ili vremenski kritične događaje
