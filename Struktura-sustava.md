@@ -38,7 +38,3 @@ U Wokwi simulatoru sve komponente su povezane sljedećim redoslijedom:
 - LED između GPIO2 i GND
 - HC-SR04 senzor s TRIG i ECHO pinovima
 - Logički analizator povezan na sve relevantne GPIO pinove radi snimanja
-
-## Napomena
-
-Wokwi je korišten za simulaciju kako bi se izbjegle hardverske greške i omogućilo ponovljivo testiranje ISR ponašanja u kontroliranom okruženju. Logički analizator omogućuje uvid u vremenski slijed signala i validaciju ispravnosti implementacije.
